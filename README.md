@@ -84,7 +84,11 @@ O resultado não atingiu significância estatística ao nível de 5%, embora est
 
 ## Visualizações dos dados
 
-### Distribuição de rodadas jogadas
+### Distribuição da quantidade de rodadas por jogador considerando outliers
+
+![Boxplot do número de rodadas](imgs/boxplot_rodadas.png)
+
+### Distribuição de rodadas jogadas até o percentil 99
 
 ![Distribuição de rodadas até o percentil 99](imgs/distribuicao_rodadas_ate_percentil_99.png)
 
@@ -92,9 +96,6 @@ O resultado não atingiu significância estatística ao nível de 5%, embora est
 
 ![Comparação da retenção por versão](imgs/comparacao_retencao_versao.png)
 
-### Distribuição do engajamento por grupo
-
-![Boxplot do número de rodadas](imgs/boxplot_rodadas.png)
 
 ## Conclusões e recomendações
 
